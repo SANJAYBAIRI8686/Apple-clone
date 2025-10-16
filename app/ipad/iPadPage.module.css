@@ -1,0 +1,1009 @@
+/* Swiss Design iPad Page - Updated with Video and New Layout */
+
+.container {
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #ffffff;
+  color: #000000;
+  line-height: 1.4;
+  overflow-x: hidden;
+}
+
+/* Hero Section with MP4 Video */
+.heroSection {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+.heroVideoContainer {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.heroVideo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  filter: brightness(1);
+}
+.heroLabel {
+  max-width: 1400px;
+  margin: 24px auto 8px auto;
+  padding: 0 60px;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: lowercase;
+}
+
+.heroOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(0, 0, 0, 0.3) 0%, rgba(0, 0, 0, 0.6) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.heroContent {
+  color: #ffffff;
+  max-width: 1400px;
+  width: 100%;
+  padding: 0 60px;
+  z-index: 2;
+}
+
+.titleContainer {
+  position: relative;
+  display: inline-block;
+}
+
+.heroTitle {
+  font-size: clamp(64px, 10vw, 120px);
+  font-weight: 900;
+  line-height: 0.9;
+  letter-spacing: -0.04em;
+  color: #ffffff;
+  margin: 0;
+  position: relative;
+  z-index: 2;
+  text-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+.titleAccent {
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  width: 100px;
+  height: 4px;
+  background-color: #ffffff;
+  z-index: 1;
+}
+
+.heroSubtitle {
+  font-size: clamp(22px, 3.5vw, 36px);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: #ffffff;
+  margin: 0;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+  text-align: right;
+}
+
+.heroHeaderRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+  justify-content: space-between;
+  width: 100%;
+  margin-bottom: 40px;
+}
+
+.heroActions {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.heroButton {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 36px;
+  background-color: #ffffff;
+  color: #000000;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+  border-radius: 4px;
+}
+
+.heroButton::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background-color: #000000;
+  transition: left 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  z-index: 1;
+}
+
+.heroButton:hover::before {
+  left: 0;
+}
+
+.heroButton:hover {
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+}
+
+.heroButton span {
+  position: relative;
+  z-index: 2;
+}
+
+.heroButtonSecondary {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 36px;
+  background-color: transparent;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border: 2px solid #ffffff;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+  border-radius: 4px;
+}
+
+.heroButtonSecondary::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background-color: #ffffff;
+  transition: left 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  z-index: 1;
+}
+
+.heroButtonSecondary:hover::before {
+  left: 0;
+}
+
+.heroButtonSecondary:hover {
+  color: #000000;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(255, 255, 255, 0.3);
+}
+
+.heroButtonSecondary span {
+  position: relative;
+  z-index: 2;
+}
+
+.buttonArrow {
+  font-size: 20px;
+  font-weight: 700;
+  transition: transform 0.3s ease;
+}
+
+.heroButton:hover .buttonArrow,
+.heroButtonSecondary:hover .buttonArrow {
+  transform: translateX(4px);
+}
+
+/* Section Header - Swiss Design */
+.sectionHeader {
+  max-width: 1400px;
+  margin: 0 auto 80px auto;
+  padding: 0 60px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  position: relative;
+  border-bottom: none; /* Remove horizontal lines */
+}
+
+.sectionTitleContainer {
+  position: relative;
+  display: inline-block;
+}
+
+.sectionTitle {
+  font-size: clamp(28px, 5vw, 48px);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #000000;
+  margin: 0;
+  position: relative;
+  z-index: 2;
+}
+
+.sectionAccent {
+  position: absolute;
+  bottom: -6px;
+  left: 0;
+  width: 60px;
+  height: 3px;
+  background-color: #000000;
+  z-index: 1;
+}
+
+/* Scrambled Cards Section - Tall and Narrow (Phone View) */
+.scrambledSection {
+  padding: 100px 0;
+  background-color: #ffffff;
+}
+
+.scrambledGrid {
+  max-width: 100%;
+  margin: 0;
+  padding: 0 60px 10px 60px;
+  display: flex;
+  gap: 24px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+}
+
+.scrambledCard {
+  display: flex;
+  flex-direction: column;
+  background-color: #f8f9fa;
+  border: 1px solid #e0e0e0;
+  border-radius: 16px;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+  flex: 0 0 400px; /* fixed width in a horizontal row */
+  height: 800px;
+  scroll-snap-align: start;
+}
+
+.scrambledCard::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background-color: #000000;
+  transition: left 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  z-index: 1;
+}
+
+.scrambledCard:hover::before {
+  left: 0;
+}
+
+.scrambledCard:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.scrambledImage {
+  position: relative;
+  height: calc(100% - 120px);
+  background-color: #ffffff;
+}
+
+.scrambledImageElement {
+  object-fit: cover; /* zoom/crop allowed */
+  object-position: center;
+  transition: transform 0.4s ease;
+}
+
+/* Optional: subtle hidden scrollbar styling */
+.scrambledGrid::-webkit-scrollbar {
+  height: 8px;
+}
+.scrambledGrid::-webkit-scrollbar-thumb {
+  background: #d0d0d0;
+  border-radius: 999px;
+}
+.scrambledGrid::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.scrambledCard:hover .scrambledImageElement {
+  transform: scale(1.05);
+}
+
+.scrambledContent {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  position: relative;
+  z-index: 2;
+  height: 120px; /* fixed footer area for title/desc */
+  justify-content: center;
+}
+
+.scrambledCode {
+  font-size: 14px; /* Even bigger text */
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #666666;
+  text-transform: uppercase;
+}
+
+.scrambledCard:hover .scrambledCode {
+  color: #cccccc;
+}
+
+.scrambledTitle {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #000000;
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.scrambledCard:hover .scrambledTitle {
+  color: #ffffff;
+}
+
+.scrambledDescription {
+  font-size: 16px; /* Even bigger description */
+  font-weight: 400;
+  line-height: 1.4;
+  color: #666666;
+  margin: 0;
+}
+
+.scrambledCard:hover .scrambledDescription {
+  color: #cccccc;
+}
+
+/* Pricing Cards Section */
+.lineupSection {
+  padding: 100px 0;
+  background-color: #f8f9fa;
+}
+
+.pricingGrid {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 60px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+}
+
+.pricingCard {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: #000000;
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.pricingCard::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+  transition: left 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  z-index: 1;
+}
+
+.pricingCard:hover::before {
+  left: 0;
+}
+
+.pricingCard:hover {
+  border-color: #000000;
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.pricingCard.featured {
+  border-color: #000000;
+  border-width: 2px;
+}
+
+.pricingCard.featured::after {
+  content: '';
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  bottom: -2px;
+  background: linear-gradient(45deg, #000000, #333333, #000000);
+  z-index: -1;
+  border-radius: 1px;
+}
+
+.pricingImage {
+  position: relative;
+  height: 350px;
+  background-color: #f8f9fa;
+  overflow: hidden;
+}
+
+.pricingImageElement {
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.pricingCard:hover .pricingImageElement {
+  transform: scale(1.05);
+}
+
+.featuredBadge {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background-color: #000000;
+  color: #ffffff;
+  padding: 8px 16px;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  z-index: 2;
+}
+
+.pricingInfo {
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  position: relative;
+  z-index: 2;
+}
+
+.pricingHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.pricingCode {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #666666;
+  text-transform: uppercase;
+}
+
+.pricingPrice {
+  font-size: 18px;
+  font-weight: 700;
+  color: #000000;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.pricingName {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #000000;
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.pricingDescription {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #666666;
+  margin: 0;
+}
+
+.pricingSpecs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 8px 0;
+}
+
+.specItem {
+  font-size: 12px;
+  font-weight: 600;
+  color: #999999;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 4px 8px;
+  background-color: #f0f0f0;
+  border-radius: 4px;
+}
+
+.pricingActions {
+  display: flex;
+  gap: 24px;
+  margin-top: 16px;
+}
+
+.learnLink,
+.buyLink {
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #000000;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.learnLink:hover,
+.buyLink:hover {
+  color: #666666;
+}
+
+/* Essentials Section */
+.essentialsSection {
+  padding: 100px 0;
+  background-color: #ffffff;
+}
+
+.essentialsGrid {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 60px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+}
+
+.essentialCard {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: #000000;
+  background-color: #f8f9fa;
+  border: 1px solid #e0e0e0;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.essentialCard::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background-color: #000000;
+  transition: left 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  z-index: 1;
+}
+
+.essentialCard:hover::before {
+  left: 0;
+}
+
+.essentialCard:hover {
+  color: #ffffff;
+  transform: translateY(-6px);
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.15);
+}
+
+.essentialImage {
+  position: relative;
+  height: 300px;
+  background-color: #ffffff;
+}
+
+.essentialImageElement {
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.4s ease;
+}
+
+.essentialCard:hover .essentialImageElement {
+  transform: scale(1.05);
+}
+
+.essentialInfo {
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  position: relative;
+  z-index: 2;
+}
+
+.essentialCode {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #666666;
+  text-transform: uppercase;
+}
+
+.essentialCard:hover .essentialCode {
+  color: #cccccc;
+}
+
+.essentialTitle {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #000000;
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.essentialCard:hover .essentialTitle {
+  color: #ffffff;
+}
+
+.essentialDescription {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #666666;
+  margin: 0;
+}
+
+.essentialCard:hover .essentialDescription {
+  color: #cccccc;
+}
+
+.essentialPrice {
+  font-size: 16px;
+  font-weight: 700;
+  color: #000000;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-top: 8px;
+}
+
+.essentialCard:hover .essentialPrice {
+  color: #ffffff;
+}
+
+.essentialArrow {
+  font-size: 18px;
+  font-weight: 700;
+  margin-top: 16px;
+  align-self: flex-start;
+  transition: transform 0.3s ease;
+}
+
+.essentialCard:hover .essentialArrow {
+  transform: translateX(8px);
+}
+
+/* Why Apple Section */
+.whyAppleSection {
+  padding: 100px 0;
+  background-color: #000000;
+  color: #ffffff;
+}
+
+.whyAppleGrid {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 60px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+}
+
+.whyAppleCard {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.whyAppleCard::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background-color: #ffffff;
+  transition: left 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  z-index: 1;
+}
+
+.whyAppleCard:hover::before {
+  left: 0;
+}
+
+.whyAppleCard:hover {
+  color: #000000;
+  transform: translateY(-6px);
+  box-shadow: 0 16px 32px rgba(255, 255, 255, 0.1);
+}
+
+.whyAppleImage {
+  position: relative;
+  height: 250px;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.whyAppleImageElement {
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.4s ease;
+}
+
+.whyAppleCard:hover .whyAppleImageElement {
+  transform: scale(1.05);
+}
+
+.whyAppleInfo {
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  position: relative;
+  z-index: 2;
+}
+
+.whyAppleCode {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #cccccc;
+  text-transform: uppercase;
+}
+
+.whyAppleCard:hover .whyAppleCode {
+  color: #666666;
+}
+
+.whyAppleTitle {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #ffffff;
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.whyAppleCard:hover .whyAppleTitle {
+  color: #000000;
+}
+
+.whyAppleDescription {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #cccccc;
+  margin: 0;
+}
+
+.whyAppleCard:hover .whyAppleDescription {
+  color: #666666;
+}
+
+.whyAppleArrow {
+  font-size: 18px;
+  font-weight: 700;
+  margin-top: 16px;
+  align-self: flex-start;
+  transition: transform 0.3s ease;
+}
+
+.whyAppleCard:hover .whyAppleArrow {
+  transform: translateX(8px);
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 1400px) {
+  .sectionHeader,
+  .scrambledGrid,
+  .pricingGrid,
+  .essentialsGrid,
+  .whyAppleGrid {
+    padding: 0 40px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .scrambledGrid {
+    grid-template-columns: 1fr; /* Single column for bigger cards */
+    gap: 40px;
+  }
+  
+  .pricingGrid {
+    grid-template-columns: 1fr;
+  }
+  
+  .essentialsGrid {
+    grid-template-columns: 1fr;
+  }
+  
+  .whyAppleGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .sectionHeader,
+  .scrambledGrid,
+  .pricingGrid,
+  .essentialsGrid,
+  .whyAppleGrid {
+    padding: 0 20px;
+  }
+  
+  .scrambledSection,
+  .lineupSection,
+  .essentialsSection,
+  .whyAppleSection {
+    padding: 80px 0;
+  }
+  
+  .scrambledGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  
+  .sectionHeader {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+  }
+  
+  .sectionMeta {
+    align-items: center;
+  }
+  
+  .heroActions {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .sectionHeader,
+  .scrambledGrid,
+  .pricingGrid,
+  .essentialsGrid,
+  .whyAppleGrid {
+    padding: 0 16px;
+  }
+  
+  .scrambledSection,
+  .lineupSection,
+  .essentialsSection,
+  .whyAppleSection {
+    padding: 60px 0;
+  }
+  
+  .scrambledGrid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .scrambledContent {
+    padding: 15px 12px;
+  }
+  
+  .pricingInfo,
+  .essentialInfo,
+  .whyAppleInfo {
+    padding: 24px;
+  }
+}
+
+/* High DPI Display Optimization */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  .scrambledImageElement,
+  .pricingImageElement,
+  .essentialImageElement,
+  .whyAppleImageElement {
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: crisp-edges;
+  }
+}
+
+/* Reduced Motion Support */
+@media (prefers-reduced-motion: reduce) {
+  .heroVideo {
+    display: none;
+  }
+  
+  .scrambledCard,
+  .pricingCard,
+  .essentialCard,
+  .whyAppleCard,
+  .heroButton,
+  .heroButtonSecondary {
+    transition: none;
+  }
+  
+  .scrambledCard:hover,
+  .pricingCard:hover,
+  .essentialCard:hover,
+  .whyAppleCard:hover,
+  .heroButton:hover,
+  .heroButtonSecondary:hover {
+    transform: none;
+  }
+}
+
+/* Focus Accessibility */
+.scrambledCard:focus,
+.pricingCard:focus,
+.essentialCard:focus,
+.whyAppleCard:focus,
+.heroButton:focus,
+.heroButtonSecondary:focus {
+  outline: 2px solid #000000;
+  outline-offset: 2px;
+}
+
+/* Print Styles */
+@media print {
+  .container {
+    background-color: #ffffff;
+    color: #000000;
+  }
+  
+  .heroSection {
+    background: #ffffff;
+  }
+  
+  .heroVideo {
+    display: none;
+  }
+  
+  .whyAppleSection {
+    background-color: #ffffff;
+    color: #000000;
+  }
+  
+  .scrambledCard,
+  .pricingCard,
+  .essentialCard,
+  .whyAppleCard {
+    border: 1px solid #000000;
+    page-break-inside: avoid;
+  }
+}

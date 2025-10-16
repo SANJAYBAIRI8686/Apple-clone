@@ -1,0 +1,325 @@
+.container {
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  color: #000;
+  background: #fff;
+  min-height: 100vh;
+}
+
+/* Hero Section */
+.heroSection {
+  background: #fff;
+  height: 400px;
+  display: flex;
+  align-items: flex-start;
+  padding-top: 60px;
+}
+
+.heroContainer {
+  max-width: 1200px;
+  width: 100%;
+  padding: 0 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.heroTitle {
+  font-size: clamp(48px, 8vw, 80px);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #000;
+  margin: 0;
+  margin-left: 25px;
+  align-self: flex-start;
+}
+
+.deviceList {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-left: 25px;
+}
+
+.deviceItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.3s ease;
+}
+
+.deviceItem:hover {
+  transform: translateY(-4px);
+}
+
+.deviceImage {
+  position: relative;
+  width: 100px;
+  height: 100px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #f5f5f7;
+  border: 1px solid #e5e5e5;
+}
+
+.deviceImageElement {
+  object-fit: contain;
+  object-position: center;
+}
+
+.deviceName {
+  font-size: 14px;
+  font-weight: 600;
+  color: #000;
+  text-align: center;
+}
+
+/* Lineup Section */
+.lineupSection {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 80px 40px;
+}
+
+.lineupTitle {
+  font-size: clamp(32px, 5vw, 48px);
+  font-weight: 700;
+  color: #000;
+  margin: 0 0 60px 50px;
+  letter-spacing: -0.01em;
+}
+
+.productsContainer {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  gap: 60px;
+  padding: 0 20px;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.productsContainer::-webkit-scrollbar {
+  display: none;
+}
+
+.productItem {
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  scroll-snap-align: start;
+  width: 400px;
+}
+
+.productCard {
+  width: 400px;
+  height: 400px;
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid #e5e5e5;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+}
+
+.productCard:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  border-color: #d0d0d0;
+}
+
+.productImage {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: #f8f9fa;
+  overflow: hidden;
+}
+
+.productImageElement {
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.4s ease;
+}
+
+.productCard:hover .productImageElement {
+  transform: scale(1.05);
+}
+
+.productBadge {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: #0071e3;
+  color: #fff;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  z-index: 2;
+}
+
+.productText {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 12px;
+  width: 100%;
+}
+
+.productName {
+  font-size: 32px;
+  font-weight: 400;
+  color: #000;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.productDescription {
+  font-size: 18px;
+  color: #000;
+  line-height: 1.4;
+  margin: 0;
+  max-width: 350px;
+}
+
+.productPrice {
+  font-size: 20px;
+  color: #000;
+  font-weight: 600;
+  margin: 0;
+}
+
+.productActions {
+  display: flex;
+  gap: 16px;
+  margin-top: auto;
+}
+
+.actionLink {
+  color: #0071e3;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.actionLink:hover {
+  color: #0051a2;
+}
+
+.actionButton {
+  background: #0071e3;
+  color: #fff;
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.actionButton:hover {
+  background: #0051a2;
+  transform: translateY(-1px);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .heroContainer {
+    padding: 0 20px;
+    gap: 24px;
+  }
+  
+  .heroTitle {
+    margin-left: 25px;
+  }
+  
+  .deviceList {
+    gap: 16px;
+    margin-left: 25px;
+  }
+  
+  .deviceImage {
+    width: 80px;
+    height: 80px;
+  }
+  
+  .deviceName {
+    font-size: 12px;
+  }
+  
+  .lineupSection {
+    padding: 60px 20px;
+  }
+  
+  .lineupTitle {
+    margin: 0 0 40px 0;
+    text-align: center;
+  }
+  
+  .productsContainer {
+    gap: 40px;
+    padding: 0 20px;
+  }
+  
+  .productItem {
+    width: 300px;
+  }
+  
+  .productCard {
+    width: 300px;
+    height: 300px;
+  }
+  
+  .productName {
+    font-size: 28px;
+  }
+  
+  .productDescription {
+    font-size: 16px;
+  }
+  
+  .productPrice {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .heroSection {
+    height: 350px;
+    padding-top: 40px;
+  }
+  
+  .heroTitle {
+    font-size: 48px;
+    margin-left: 25px;
+  }
+  
+  .deviceList {
+    gap: 12px;
+    margin-left: 25px;
+  }
+  
+  .deviceImage {
+    width: 70px;
+    height: 70px;
+  }
+  
+  .productCard {
+    height: auto;
+    min-height: 400px;
+  }
+  
+  .productContent {
+    height: auto;
+    gap: 16px;
+  }
+}

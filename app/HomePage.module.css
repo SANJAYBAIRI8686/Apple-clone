@@ -1,0 +1,439 @@
+.container {
+  min-height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+/* Hero Sections */
+.heroSection {
+  position: relative;
+  height: 100vh;
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #000000;
+  overflow: hidden;
+}
+
+.whiteHero {
+  background-color: #ffffff;
+}
+
+.heroImage {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1;
+}
+
+.heroImageElement {
+  object-fit: cover;
+  object-position: center center;
+  width: 100%;
+  height: 100%;
+}
+
+.heroContent {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: #ffffff;
+  max-width: 1024px;
+  padding: 0 22px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.heroTitle {
+  font-size: clamp(40px, 8vw, 56px);
+  font-weight: 600;
+  line-height: 1.07143;
+  letter-spacing: -0.005em;
+  margin: 0 0 6px 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  text-align: center;
+  word-wrap: break-word;
+  hyphens: auto;
+}
+
+.heroSubtitle {
+  font-size: clamp(20px, 4vw, 28px);
+  font-weight: 400;
+  line-height: 1.14286;
+  letter-spacing: 0.007em;
+  margin: 0 0 20px 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  text-align: center;
+  word-wrap: break-word;
+  hyphens: auto;
+}
+
+.heroLinks {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.heroLink {
+  color: #0071e3;
+  text-decoration: none;
+  font-size: clamp(17px, 3vw, 21px);
+  font-weight: 400;
+  line-height: 1.381;
+  letter-spacing: 0.011em;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  padding: 8px 0;
+  position: relative;
+}
+
+.heroLink:hover {
+  text-decoration: underline;
+  color: #0077ed;
+  transform: translateY(-1px);
+}
+
+.heroLink:active {
+  transform: translateY(0);
+}
+
+.darkText {
+  color: #1d1d1f;
+}
+
+.darkLink {
+  color: #0071e3;
+}
+
+/* Apple Watch Specific Styles */
+.watchLogo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+
+.appleSymbol {
+  font-size: clamp(24px, 4vw, 28px);
+  line-height: 1;
+}
+
+.watchText {
+  font-size: clamp(24px, 4vw, 28px);
+  font-weight: 400;
+  line-height: 1.14286;
+  letter-spacing: 0.007em;
+  color: #ffffff;
+}
+
+.watchSeries {
+  font-size: clamp(18px, 3vw, 21px);
+  font-weight: 400;
+  line-height: 1.381;
+  letter-spacing: 0.011em;
+  color: #ff3b30;
+  margin: 0 0 10px 0;
+  text-align: center;
+}
+
+/* Promotional Grid */
+.promoGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1px;
+  background-color: #d2d2d7;
+  width: 100%;
+}
+
+.promoCard {
+  position: relative;
+  height: 580px;
+  overflow: hidden;
+  background-color: #ffffff;
+  transition: transform 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.promoCard:hover {
+  transform: scale(1.01);
+  z-index: 10;
+}
+
+.promoImage {
+  object-fit: cover;
+  object-position: center center;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.promoCard:hover .promoImage {
+  transform: scale(1.05);
+}
+
+.promoContent {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #ffffff;
+  padding: 0 22px;
+  z-index: 2;
+  width: 100%;
+}
+
+.darkContent {
+  color: #1d1d1f;
+}
+
+.promoTitle {
+  font-size: clamp(32px, 6vw, 48px);
+  font-weight: 600;
+  line-height: 1.08349;
+  letter-spacing: -0.003em;
+  margin: 0 0 8px 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  text-align: center;
+  word-wrap: break-word;
+  hyphens: auto;
+}
+
+.promoSubtitle {
+  font-size: clamp(18px, 3vw, 24px);
+  font-weight: 400;
+  line-height: 1.16667;
+  letter-spacing: 0.009em;
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  text-align: center;
+  word-wrap: break-word;
+  hyphens: auto;
+}
+
+/* Enhanced Mobile Responsive Design */
+@media (max-width: 1200px) {
+  .heroContent {
+    padding: 0 20px;
+  }
+  
+  .promoContent {
+    padding: 0 20px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .heroSection {
+    height: 90vh;
+    min-height: 500px;
+  }
+  
+  .promoCard {
+    height: 520px;
+  }
+  
+  .heroLinks {
+    gap: 25px;
+  }
+}
+
+@media (max-width: 768px) {
+  .heroSection {
+    height: 80vh;
+    min-height: 450px;
+  }
+  
+  .heroContent {
+    padding: 0 16px;
+  }
+  
+  .heroLinks {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .promoGrid {
+    grid-template-columns: 1fr;
+  }
+  
+  .promoCard {
+    height: 450px;
+  }
+  
+  .promoContent {
+    padding: 0 16px;
+  }
+  
+  .watchLogo {
+    flex-direction: column;
+    gap: 4px;
+  }
+}
+
+@media (max-width: 640px) {
+  .heroSection {
+    height: 70vh;
+    min-height: 400px;
+  }
+  
+  .promoCard {
+    height: 400px;
+  }
+  
+  .heroLinks {
+    gap: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .heroSection {
+    height: 60vh;
+    min-height: 350px;
+  }
+  
+  .heroContent {
+    padding: 0 12px;
+  }
+  
+  .promoCard {
+    height: 350px;
+  }
+  
+  .promoContent {
+    padding: 0 12px;
+  }
+  
+  .heroLinks {
+    gap: 10px;
+  }
+}
+
+@media (max-width: 360px) {
+  .heroSection {
+    height: 50vh;
+    min-height: 300px;
+  }
+  
+  .promoCard {
+    height: 300px;
+  }
+  
+  .heroContent {
+    padding: 0 8px;
+  }
+  
+  .promoContent {
+    padding: 0 8px;
+  }
+}
+
+/* Landscape Mobile Optimization */
+@media (max-height: 500px) and (orientation: landscape) {
+  .heroSection {
+    height: 100vh;
+    min-height: 300px;
+  }
+  
+  .heroTitle {
+    font-size: clamp(28px, 6vh, 40px);
+  }
+  
+  .heroSubtitle {
+    font-size: clamp(16px, 3vh, 20px);
+  }
+  
+  .heroLinks {
+    gap: 20px;
+  }
+  
+  .promoCard {
+    height: 300px;
+  }
+}
+
+/* High DPI Display Optimization */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  .heroImageElement,
+  .promoImage {
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: crisp-edges;
+  }
+}
+
+/* Reduced Motion Support */
+@media (prefers-reduced-motion: reduce) {
+  .heroLink,
+  .promoCard,
+  .promoImage {
+    transition: none;
+  }
+  
+  .promoCard:hover {
+    transform: none;
+  }
+  
+  .promoCard:hover .promoImage {
+    transform: none;
+  }
+  
+  .heroLink:hover {
+    transform: none;
+  }
+}
+
+/* Dark Mode Support */
+@media (prefers-color-scheme: dark) {
+  .whiteHero {
+    background-color: #1c1c1e;
+  }
+  
+  .darkText {
+    color: #f2f2f7;
+  }
+  
+  .promoCard {
+    background-color: #1c1c1e;
+  }
+}
+
+/* Focus Accessibility */
+.heroLink:focus,
+.promoCard:focus {
+  outline: 2px solid #0071e3;
+  outline-offset: 2px;
+}
+
+/* Print Styles */
+@media print {
+  .heroSection {
+    height: auto;
+    min-height: auto;
+    page-break-inside: avoid;
+  }
+  
+  .promoGrid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .promoCard {
+    height: auto;
+    min-height: 200px;
+  }
+}
